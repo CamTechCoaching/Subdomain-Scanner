@@ -1,0 +1,7 @@
+www
+info
+blog
+careers
+page
+home
+subdomain
